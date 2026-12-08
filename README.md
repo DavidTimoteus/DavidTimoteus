@@ -89,16 +89,16 @@ https://davidtimoteus.github.io/Portofolioku/
 
 | Bahasa / Teknologi | Indikator Progress | Persentase |
 |---|:---:|:---:|
-| **JavaScript** | ![](https://progress-bar.xyz/25/?title=&width=220&color=F7DF1E&suffix=%25) | `25%` |
-| **Rust** | ![](https://progress-bar.xyz/21/?title=&width=220&color=38BDF8&suffix=%25) | `21%` |
-| **Python** | ![](https://progress-bar.xyz/12/?title=&width=220&color=3776AB&suffix=%25) | `12%` |
+| **JavaScript** | ![](https://progress-bar.xyz/24/?title=&width=220&color=F7DF1E&suffix=%25) | `24%` |
+| **Rust** | ![](https://progress-bar.xyz/20/?title=&width=220&color=38BDF8&suffix=%25) | `20%` |
+| **Python** | ![](https://progress-bar.xyz/17/?title=&width=220&color=3776AB&suffix=%25) | `17%` |
 | **HTML** | ![](https://progress-bar.xyz/11/?title=&width=220&color=E34F26&suffix=%25) | `11%` |
-| **CSS** | ![](https://progress-bar.xyz/8/?title=&width=220&color=1572B6&suffix=%25) | `8%` |
-| **Blade** | ![](https://progress-bar.xyz/7/?title=&width=220&color=FF2D20&suffix=%25) | `7%` |
+| **CSS** | ![](https://progress-bar.xyz/7/?title=&width=220&color=1572B6&suffix=%25) | `7%` |
+| **Blade** | ![](https://progress-bar.xyz/6/?title=&width=220&color=FF2D20&suffix=%25) | `6%` |
 | **TypeScript** | ![](https://progress-bar.xyz/5/?title=&width=220&color=3178C6&suffix=%25) | `5%` |
 | **PHP** | ![](https://progress-bar.xyz/5/?title=&width=220&color=777BB4&suffix=%25) | `5%` |
 
-*Terakhir diperbarui otomatis: 2026-12-07 — dihitung dari seluruh repository publik.*
+*Terakhir diperbarui otomatis: 2026-12-08 — dihitung dari seluruh repository publik.*
 
   </details>
 </div>
