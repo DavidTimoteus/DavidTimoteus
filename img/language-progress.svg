@@ -117,17 +117,17 @@
         <rect x="180" y="5" width="460" height="18" rx="9" fill="#131D33" stroke="#233554" stroke-width="1" />
 
         <!-- Bar Fill with Animation -->
-        <rect x="180" y="5" width="92" height="18" rx="9" fill="url(#grad-lang-1)">
-          <animate attributeName="width" from="0" to="92" dur="1.2s" begin="0.18s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
+        <rect x="180" y="5" width="97" height="18" rx="9" fill="url(#grad-lang-1)">
+          <animate attributeName="width" from="0" to="97" dur="1.2s" begin="0.18s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1" />
         </rect>
 
         <!-- Shimmer Highlight Effect -->
-        <rect x="180" y="5" width="92" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.15" />
+        <rect x="180" y="5" width="97" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.15" />
 
         <!-- Percentage Badge -->
         <g transform="translate(658, 4)">
           <rect width="64" height="20" rx="6" fill="#131D33" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.6" />
-          <text x="32" y="14" fill="#38BDF8" font-family="'Fira Code', ui-monospace, monospace" font-size="12" font-weight="700" text-anchor="middle">20%</text>
+          <text x="32" y="14" fill="#38BDF8" font-family="'Fira Code', ui-monospace, monospace" font-size="12" font-weight="700" text-anchor="middle">21%</text>
         </g>
       </g>
       <!-- Row 3: Python -->

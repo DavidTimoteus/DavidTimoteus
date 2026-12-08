@@ -90,7 +90,7 @@ https://davidtimoteus.github.io/Portofolioku/
 | Bahasa / Teknologi | Indikator Progress | Persentase |
 |---|:---:|:---:|
 | **JavaScript** | ![](https://progress-bar.xyz/24/?title=&width=220&color=F7DF1E&suffix=%25) | `24%` |
-| **Rust** | ![](https://progress-bar.xyz/20/?title=&width=220&color=38BDF8&suffix=%25) | `20%` |
+| **Rust** | ![](https://progress-bar.xyz/21/?title=&width=220&color=38BDF8&suffix=%25) | `21%` |
 | **Python** | ![](https://progress-bar.xyz/17/?title=&width=220&color=3776AB&suffix=%25) | `17%` |
 | **HTML** | ![](https://progress-bar.xyz/11/?title=&width=220&color=E34F26&suffix=%25) | `11%` |
 | **CSS** | ![](https://progress-bar.xyz/7/?title=&width=220&color=1572B6&suffix=%25) | `7%` |
