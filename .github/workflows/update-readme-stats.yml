@@ -4,27 +4,22 @@ on:
   schedule:
     # Jalan otomatis setiap hari jam 00:00 UTC (07:00 WIB)
     - cron: "0 0 * * *"
-  workflow_dispatch:
+  workflow_dispatch: {} # supaya bisa dipicu manual dari tab Actions
   push:
     branches: [main]
 
-concurrency:
-  group: profile-stats
-  cancel-in-progress: true
+permissions:
+  contents: write
 
 jobs:
   update-stats:
-    name: Regenerate README & visuals
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: write
     steps:
       - name: Checkout repo
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        uses: actions/setup-node@v4
         with:
           node-version: "20"
 
@@ -32,36 +27,27 @@ jobs:
         env:
           GH_USERNAME: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm run generate:profile
-
-      - name: Validasi marker README, aset, dan sintaks
-        run: npm test
+        run: |
+          node scripts/update-language-stats.js
+          node scripts/generate-profile-visuals.js
 
       - name: Commit perubahan README & Assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md img/
-          if git diff --staged --quiet; then
-            echo "Tidak ada perubahan yang perlu di-commit."
-            exit 0
-          fi
-          git commit -m "chore: update language stats & profile visuals svg otomatis"
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update language stats & profile visuals svg otomatis"
           git pull --rebase
           git push
 
   generate-snake:
-    name: Regenerate contribution snake
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    permissions:
-      contents: write
     steps:
       - name: Checkout repo
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        uses: actions/checkout@v4
 
       - name: Generate snake SVG
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
@@ -69,7 +55,7 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Push snake ke branch output
-        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist

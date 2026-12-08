@@ -13,15 +13,8 @@ let TOKEN = process.env.GITHUB_TOKEN;
 
 if (!TOKEN) {
   try {
-    TOKEN = execSync("gh auth token", {
-      encoding: "utf8",
-      stdio: ["ignore", "pipe", "ignore"],
-    }).trim();
-  } catch (err) {
-    console.warn(
-      "GITHUB_TOKEN tidak tersedia dan `gh auth token` gagal; permintaan API mungkin dibatasi."
-    );
-  }
+    TOKEN = execSync("gh auth token", { encoding: "utf8" }).trim();
+  } catch (e) {}
 }
 const README_PATH = path.join(__dirname, "..", "README.md");
 const SVG_OUTPUT_PATH = path.join(__dirname, "..", "img", "language-progress.svg");
@@ -241,16 +234,16 @@ async function main() {
   const markdownSection = [
     '<div align="center">',
     "",
-    '  <img src="img/language-progress.svg" alt="Komposisi bahasa pada repository publik" width="100%" />',
+    '  <img src="img/language-progress.svg" alt="Statistik Bahasa Pemrograman & Progress" width="100%" />',
     "",
     "  <details>",
     "    <summary><b>📊 Klik di sini untuk melihat tabel rincian data</b></summary>",
     "",
-    "| Bahasa / Teknologi | Komposisi | Persentase |",
+    "| Bahasa / Teknologi | Indikator Progress | Persentase |",
     "|---|:---:|:---:|",
     ...tableRows,
     "",
-    `*Terakhir diperbarui otomatis: ${nowFormatted} — komposisi byte sumber pada seluruh repository publik, bukan indikator keahlian.*`,
+    `*Terakhir diperbarui otomatis: ${nowFormatted} — dihitung dari seluruh repository publik.*`,
     "",
     "  </details>",
     "</div>",

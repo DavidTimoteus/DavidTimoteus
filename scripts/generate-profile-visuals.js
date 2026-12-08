@@ -13,15 +13,8 @@ let TOKEN = process.env.GITHUB_TOKEN;
 
 if (!TOKEN) {
   try {
-    TOKEN = execSync("gh auth token", {
-      encoding: "utf8",
-      stdio: ["ignore", "pipe", "ignore"],
-    }).trim();
-  } catch (err) {
-    console.warn(
-      "GITHUB_TOKEN tidak tersedia dan `gh auth token` gagal; permintaan API mungkin dibatasi."
-    );
-  }
+    TOKEN = execSync("gh auth token", { encoding: "utf8" }).trim();
+  } catch (e) {}
 }
 
 const IMG_DIR = path.join(__dirname, "..", "img");
