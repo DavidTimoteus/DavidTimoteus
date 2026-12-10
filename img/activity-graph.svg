@@ -43,23 +43,23 @@
     <rect width="32" height="32" rx="8" fill="#161B22" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.4" />
     <text x="16" y="22" font-size="16" text-anchor="middle">📈</text>
     <text x="44" y="17" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Aktivitas &amp; Tren Kontribusi GitHub</text>
-    <text x="44" y="32" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Total 1093 kontribusi terverifikasi tahun ini • GitHub GraphQL API</text>
+    <text x="44" y="32" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Total 1307 kontribusi terverifikasi tahun ini • GitHub GraphQL API</text>
   </g>
 
   <!-- Total Badge -->
   <g transform="translate(660, 24)">
     <rect width="140" height="28" rx="6" fill="#161B22" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.4" />
-    <text x="70" y="18" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="11.5" font-weight="700" text-anchor="middle">🔥 1093 Commits</text>
+    <text x="70" y="18" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="11.5" font-weight="700" text-anchor="middle">🔥 1307 Commits</text>
   </g>
 
   <!-- Divider -->
   <line x1="40" y1="68" x2="800" y2="68" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
 
   <!-- Area Fill -->
-  <path d="M 50 250 C 83.63636363636364 250, 83.63636363636364 250, 117.27272727272728 250 C 150.90909090909093 250, 150.90909090909093 250, 184.54545454545456 250 C 218.1818181818182 250, 218.1818181818182 250, 251.8181818181818 250 C 285.4545454545455 250, 285.4545454545455 250, 319.0909090909091 250 C 352.72727272727275 250, 352.72727272727275 250, 386.3636363636364 250 C 420 250, 420 247.08835341365463, 453.6363636363636 247.08835341365463 C 487.27272727272725 247.08835341365463, 487.27272727272725 215.93373493975903, 520.9090909090909 215.93373493975903 C 554.5454545454545 215.93373493975903, 554.5454545454545 250, 588.1818181818182 250 C 621.8181818181819 250, 621.8181818181819 234.27710843373495, 655.4545454545455 234.27710843373495 C 689.0909090909091 234.27710843373495, 689.0909090909091 129.45783132530119, 722.7272727272727 129.45783132530119 C 756.3636363636364 129.45783132530119, 756.3636363636364 105, 790 105 L 790 250 L 50 250 Z" fill="url(#act-area-fill)" />
+  <path d="M 50 250 C 83.63636363636364 250, 83.63636363636364 250, 117.27272727272728 250 C 150.90909090909093 250, 150.90909090909093 250, 184.54545454545456 250 C 218.1818181818182 250, 218.1818181818182 250, 251.8181818181818 250 C 285.4545454545455 250, 285.4545454545455 250, 319.0909090909091 250 C 352.72727272727275 250, 352.72727272727275 250, 386.3636363636364 250 C 420 250, 420 247.9634831460674, 453.6363636363636 247.9634831460674 C 487.27272727272725 247.9634831460674, 487.27272727272725 226.17275280898878, 520.9090909090909 226.17275280898878 C 554.5454545454545 226.17275280898878, 554.5454545454545 250, 588.1818181818182 250 C 621.8181818181819 250, 621.8181818181819 239.00280898876406, 655.4545454545455 239.00280898876406 C 689.0909090909091 239.00280898876406, 689.0909090909091 165.688202247191, 722.7272727272727 165.688202247191 C 756.3636363636364 165.688202247191, 756.3636363636364 105, 790 105 L 790 250 L 50 250 Z" fill="url(#act-area-fill)" />
 
   <!-- Line Stroke -->
-  <path d="M 50 250 C 83.63636363636364 250, 83.63636363636364 250, 117.27272727272728 250 C 150.90909090909093 250, 150.90909090909093 250, 184.54545454545456 250 C 218.1818181818182 250, 218.1818181818182 250, 251.8181818181818 250 C 285.4545454545455 250, 285.4545454545455 250, 319.0909090909091 250 C 352.72727272727275 250, 352.72727272727275 250, 386.3636363636364 250 C 420 250, 420 247.08835341365463, 453.6363636363636 247.08835341365463 C 487.27272727272725 247.08835341365463, 487.27272727272725 215.93373493975903, 520.9090909090909 215.93373493975903 C 554.5454545454545 215.93373493975903, 554.5454545454545 250, 588.1818181818182 250 C 621.8181818181819 250, 621.8181818181819 234.27710843373495, 655.4545454545455 234.27710843373495 C 689.0909090909091 234.27710843373495, 689.0909090909091 129.45783132530119, 722.7272727272727 129.45783132530119 C 756.3636363636364 129.45783132530119, 756.3636363636364 105, 790 105" fill="none" stroke="url(#act-line-stroke)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 50 250 C 83.63636363636364 250, 83.63636363636364 250, 117.27272727272728 250 C 150.90909090909093 250, 150.90909090909093 250, 184.54545454545456 250 C 218.1818181818182 250, 218.1818181818182 250, 251.8181818181818 250 C 285.4545454545455 250, 285.4545454545455 250, 319.0909090909091 250 C 352.72727272727275 250, 352.72727272727275 250, 386.3636363636364 250 C 420 250, 420 247.9634831460674, 453.6363636363636 247.9634831460674 C 487.27272727272725 247.9634831460674, 487.27272727272725 226.17275280898878, 520.9090909090909 226.17275280898878 C 554.5454545454545 226.17275280898878, 554.5454545454545 250, 588.1818181818182 250 C 621.8181818181819 250, 621.8181818181819 239.00280898876406, 655.4545454545455 239.00280898876406 C 689.0909090909091 239.00280898876406, 689.0909090909091 165.688202247191, 722.7272727272727 165.688202247191 C 756.3636363636364 165.688202247191, 756.3636363636364 105, 790 105" fill="none" stroke="url(#act-line-stroke)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
 
   <!-- Grid Base Line -->
   <line x1="50" y1="250" x2="790" y2="250" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="4 4" />
@@ -109,18 +109,18 @@
         
       </g>
       <g>
-        <circle cx="453.6363636363636" cy="247.08835341365463" r="6" fill="#38BDF8" fill-opacity="0.25" />
-        <circle cx="453.6363636363636" cy="247.08835341365463" r="3.5" fill="#38BDF8" stroke="#0B1120" stroke-width="1.5">
+        <circle cx="453.6363636363636" cy="247.9634831460674" r="6" fill="#38BDF8" fill-opacity="0.25" />
+        <circle cx="453.6363636363636" cy="247.9634831460674" r="3.5" fill="#38BDF8" stroke="#0B1120" stroke-width="1.5">
           <animate attributeName="r" values="3.5;5;3.5" dur="3s" begin="0.68s" repeatCount="indefinite" />
         </circle>
-        <text x="453.6363636363636" y="237.08835341365463" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="10" font-weight="700" text-anchor="middle">10</text>
+        <text x="453.6363636363636" y="237.9634831460674" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="10" font-weight="700" text-anchor="middle">10</text>
       </g>
       <g>
-        <circle cx="520.9090909090909" cy="215.93373493975903" r="6" fill="#38BDF8" fill-opacity="0.25" />
-        <circle cx="520.9090909090909" cy="215.93373493975903" r="3.5" fill="#38BDF8" stroke="#0B1120" stroke-width="1.5">
+        <circle cx="520.9090909090909" cy="226.17275280898878" r="6" fill="#38BDF8" fill-opacity="0.25" />
+        <circle cx="520.9090909090909" cy="226.17275280898878" r="3.5" fill="#38BDF8" stroke="#0B1120" stroke-width="1.5">
           <animate attributeName="r" values="3.5;5;3.5" dur="3s" begin="0.76s" repeatCount="indefinite" />
         </circle>
-        <text x="520.9090909090909" y="205.93373493975903" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="10" font-weight="700" text-anchor="middle">117</text>
+        <text x="520.9090909090909" y="216.17275280898878" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="10" font-weight="700" text-anchor="middle">117</text>
       </g>
       <g>
         <circle cx="588.1818181818182" cy="250" r="6" fill="#38BDF8" fill-opacity="0.25" />
@@ -130,25 +130,25 @@
         
       </g>
       <g>
-        <circle cx="655.4545454545455" cy="234.27710843373495" r="6" fill="#38BDF8" fill-opacity="0.25" />
-        <circle cx="655.4545454545455" cy="234.27710843373495" r="3.5" fill="#38BDF8" stroke="#0B1120" stroke-width="1.5">
+        <circle cx="655.4545454545455" cy="239.00280898876406" r="6" fill="#38BDF8" fill-opacity="0.25" />
+        <circle cx="655.4545454545455" cy="239.00280898876406" r="3.5" fill="#38BDF8" stroke="#0B1120" stroke-width="1.5">
           <animate attributeName="r" values="3.5;5;3.5" dur="3s" begin="0.92s" repeatCount="indefinite" />
         </circle>
-        <text x="655.4545454545455" y="224.27710843373495" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="10" font-weight="700" text-anchor="middle">54</text>
+        <text x="655.4545454545455" y="229.00280898876406" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="10" font-weight="700" text-anchor="middle">54</text>
       </g>
       <g>
-        <circle cx="722.7272727272727" cy="129.45783132530119" r="6" fill="#38BDF8" fill-opacity="0.25" />
-        <circle cx="722.7272727272727" cy="129.45783132530119" r="3.5" fill="#38BDF8" stroke="#0B1120" stroke-width="1.5">
+        <circle cx="722.7272727272727" cy="165.688202247191" r="6" fill="#38BDF8" fill-opacity="0.25" />
+        <circle cx="722.7272727272727" cy="165.688202247191" r="3.5" fill="#38BDF8" stroke="#0B1120" stroke-width="1.5">
           <animate attributeName="r" values="3.5;5;3.5" dur="3s" begin="1.00s" repeatCount="indefinite" />
         </circle>
-        <text x="722.7272727272727" y="119.45783132530119" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="10" font-weight="700" text-anchor="middle">414</text>
+        <text x="722.7272727272727" y="155.688202247191" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="10" font-weight="700" text-anchor="middle">414</text>
       </g>
       <g>
         <circle cx="790" cy="105" r="6" fill="#38BDF8" fill-opacity="0.25" />
         <circle cx="790" cy="105" r="3.5" fill="#38BDF8" stroke="#0B1120" stroke-width="1.5">
           <animate attributeName="r" values="3.5;5;3.5" dur="3s" begin="1.08s" repeatCount="indefinite" />
         </circle>
-        <text x="790" y="95" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="10" font-weight="700" text-anchor="middle">498</text>
+        <text x="790" y="95" fill="#38BDF8" font-family="'Fira Code', monospace" font-size="10" font-weight="700" text-anchor="middle">712</text>
       </g>
   
       <text x="50" y="270" fill="#8B949E" font-family="-apple-system, sans-serif" font-size="11" text-anchor="middle">Jan</text>
