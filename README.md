@@ -92,13 +92,13 @@ https://davidtimoteus.github.io/Portofolioku/
 | **JavaScript** | ![](https://progress-bar.xyz/32/?title=&width=220&color=F7DF1E&suffix=%25) | `32%` |
 | **Rust** | ![](https://progress-bar.xyz/16/?title=&width=220&color=38BDF8&suffix=%25) | `16%` |
 | **Python** | ![](https://progress-bar.xyz/13/?title=&width=220&color=3776AB&suffix=%25) | `13%` |
-| **HTML** | ![](https://progress-bar.xyz/9/?title=&width=220&color=E34F26&suffix=%25) | `9%` |
-| **PLpgSQL** | ![](https://progress-bar.xyz/8/?title=&width=220&color=38BDF8&suffix=%25) | `8%` |
+| **PLpgSQL** | ![](https://progress-bar.xyz/9/?title=&width=220&color=38BDF8&suffix=%25) | `9%` |
+| **HTML** | ![](https://progress-bar.xyz/8/?title=&width=220&color=E34F26&suffix=%25) | `8%` |
 | **CSS** | ![](https://progress-bar.xyz/6/?title=&width=220&color=1572B6&suffix=%25) | `6%` |
 | **Blade** | ![](https://progress-bar.xyz/5/?title=&width=220&color=FF2D20&suffix=%25) | `5%` |
 | **TypeScript** | ![](https://progress-bar.xyz/4/?title=&width=220&color=3178C6&suffix=%25) | `4%` |
 
-*Terakhir diperbarui otomatis: 2026-12-12 — dihitung dari seluruh repository publik.*
+*Terakhir diperbarui otomatis: 2026-12-13 — dihitung dari seluruh repository publik.*
 
   </details>
 </div>
