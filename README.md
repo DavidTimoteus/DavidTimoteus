@@ -89,7 +89,7 @@ https://davidtimoteus.github.io/Portofolioku/
 
 | Bahasa / Teknologi | Indikator Progress | Persentase |
 |---|:---:|:---:|
-| **JavaScript** | ![](https://progress-bar.xyz/32/?title=&width=220&color=F7DF1E&suffix=%25) | `32%` |
+| **JavaScript** | ![](https://progress-bar.xyz/33/?title=&width=220&color=F7DF1E&suffix=%25) | `33%` |
 | **Rust** | ![](https://progress-bar.xyz/16/?title=&width=220&color=38BDF8&suffix=%25) | `16%` |
 | **Python** | ![](https://progress-bar.xyz/13/?title=&width=220&color=3776AB&suffix=%25) | `13%` |
 | **PLpgSQL** | ![](https://progress-bar.xyz/9/?title=&width=220&color=38BDF8&suffix=%25) | `9%` |
@@ -98,7 +98,7 @@ https://davidtimoteus.github.io/Portofolioku/
 | **Blade** | ![](https://progress-bar.xyz/5/?title=&width=220&color=FF2D20&suffix=%25) | `5%` |
 | **TypeScript** | ![](https://progress-bar.xyz/4/?title=&width=220&color=3178C6&suffix=%25) | `4%` |
 
-*Terakhir diperbarui otomatis: 2026-12-14 — dihitung dari seluruh repository publik.*
+*Terakhir diperbarui otomatis: 2026-12-15 — dihitung dari seluruh repository publik.*
 
   </details>
 </div>
